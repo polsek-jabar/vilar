@@ -422,7 +422,7 @@
     --referral-contact-verification-p-span-verified-false-color: #f00;
     --referral-guidance-note-color: #333;
     --referral-features-referral-features-item-bg: #eee;
-    --referral-features-referral-features-item-feature-icon-div-bg: linear-gradient(to bottom,#a66666 0%,#734242 100%);
+    --referral-features-referral-features-item-feature-icon-div-bg: linear-gradient(0deg, #ff0000 0%, #b30000 50%, #ff0000 100%);
     --referral-features-referral-features-item-feature-info-span-color: #333;
     --referral-features-referral-features-item-feature-info-p-color: #874b4b;
     --referral-verification-cntr-input-form-control-border: #dedede;
@@ -434,7 +434,7 @@
     --referral-verification-cntr-terms-conditions-cntr-ol-border: 1px solid #bbb;
     --referral-verification-cntr-footer-line-bg: #ddd;
     --referral-verification-cntr-verified-false-before-bg: rgba(255,255,255,.6);
-    --referral-verification-cntr-verified-false-profile-link-bg: linear-gradient(to bottom,#a66666 0%,#734242 100%);
+    --referral-verification-cntr-verified-false-profile-link-bg: linear-gradient(0deg, #ff0000 0%, #b30000 50%, #ff0000 100%);
     --referral-verification-cntr-verified-false-profile-link-color: #fff;
     --referral-verification-cntr-verified-false-profile-link-hover-bg: linear-gradient(to bottom,#734242 0%,#a66666 100%);
     --pending-verification-cntr-icon-cntr-bg: #874b4b;
@@ -531,7 +531,7 @@
     --mission-cntr-item-action-cntr-action-btn-color: #fff;
     --mission-cntr-item-action-cntr-btn-hover-bg: #0c9733;
     --mission-cntr-item-action-cntr-btn-hover-color: #fff;
-    --mission-cntr-item-claimable-action-cntr-action-btn-bg: linear-gradient(to bottom,#a66666 0%,#734242 100%);
+    --mission-cntr-item-claimable-action-cntr-action-btn-bg: linear-gradient(0deg, #ff0000 0%, #b30000 50%, #ff0000 100%);
     --mission-cntr-item-claimable-action-cntr-action-btn-color: #fff;
     --mission-cntr-item-claimable-action-cntr-action-btn-hover-bg: linear-gradient(to bottom,#734242 0%,#a66666 100%);
     --mission-cntr-item-claimable-action-cntr-action-btn-hover-color: #fff;
@@ -603,7 +603,7 @@
     --recommended-for-instant-process-span-color: #333;
     --payment-method-selection-label-bs: 0 1px 2px rgba(0,0,0,.2);
     --payment-method-selection-input-radio-label-color: #000;
-    --payment-method-selection-input-radio-checked-label-bg: linear-gradient(to bottom,#a66666 0%,#734242 100%);
+    --payment-method-selection-input-radio-checked-label-bg: linear-gradient(0deg, #ff0000 0%, #b30000 50%, #ff0000 100%);
     --payment-method-selection-input-radio-checked-label-color: #fff;
     --payment-maintenance-cntr-bg: #cbcbcb;
     --payment-maintenance-cntr-color: #333;
@@ -669,15 +669,15 @@
     --data-cntr-background-promotions-bg: #fff;
     --hot-match-cntr-color: #3c676b;
     --hot-match-cntr-data-match-info-date-color: #5e1414;
-    --login-panel-login-btn-bg: linear-gradient(to bottom,#c8c8c8 0%,#7b7b7b 100%);
+    --login-panel-login-btn-bg: linear-gradient(to bottom, #ff0000 0%, #680000 100%);
     --login-panel-login-btn-color: #fff;
     --login-panel-login-btn-border: transparent;
-    --login-panel-login-btn-hover-bg: linear-gradient(to bottom,#7b7b7b 0%,#c8c8c8 100%);
+    --login-panel-login-btn-hover-bg: linear-gradient(to bottom, #ff0000 0%, #680000 100%);
     --login-panel-login-btn-hover-color: #fff;
-    --login-panel-register-btn-bg: linear-gradient(to bottom,#a26464 0%,#4e1e1e 100%);
+    --login-panel-register-btn-bg: linear-gradient(to bottom,#4e1e1e 0%,#a26464 100%);
     --login-panel-register-btn-color: #fff;
     --login-panel-register-btn-border: transparent;
-    --login-panel-register-btn-hover-bg: linear-gradient(to bottom,#4e1e1e 0%,#a26464 100%);
+    --login-panel-register-btn-hover-bg: linear-gradient(to bottom, #ff0000 0%, #680000 100%);
     --login-panel-register-btn-hover-color: #fff;
     --login-panel-register-btn-hover-ts: none;
     --provider-cntr-border: #979797;
@@ -724,7 +724,7 @@
     --std-inline-form-group-label-color: #838383;
     --std-inline-form-group-section-asterisk-color: #f00;
     --std-inline-form-group-form-control-readonly-bg: #d5d9e6;
-    --std-btn-group-btn-primary-bg: linear-gradient(to bottom,#a66666 0%,#734242 100%);
+    --std-btn-group-btn-primary-bg: linear-gradient(0deg, #ff0000 0%, #b30000 50%, #ff0000 100%);
     --std-btn-group-btn-primary-color: #fff;
     --std-btn-group-btn-primary-hover-bg: linear-gradient(to bottom,#734242 0%,#a66666 100%);
     --std-btn-group-btn-primary-hover-color: #fff;
@@ -938,7 +938,7 @@
     --introjs-bullets-ul-li-a-active-hover-bg: #a66666;
     --introjs-skipbtn-color: #a66666;
     --daily-reward-cntr-std-secondary-btn-color: #fff;
-    --daily-reward-cntr-std-secondary-btn-bg: linear-gradient(to bottom,#a66666 0%,#734242 100%);
+    --daily-reward-cntr-std-secondary-btn-bg: linear-gradient(0deg, #ff0000 0%, #b30000 50%, #ff0000 100%);
     --daily-reward-cntr-std-secondary-btn-hover-bg: linear-gradient(to bottom,#734242 0%,#a66666 100%);
     --modal-body-pending-transaction-sum-cntr-border: 1px dashed #874b4b;
     --modal-body-pending-transaction-sum-cntr-color: #333;
@@ -1023,7 +1023,7 @@
     --modal-body-p-color: #848484;
     --modal-footer-border: #eee;
     --modal-footer-btn-primary-color: #fff;
-    --modal-footer-btn-primary-bg: linear-gradient(to bottom,#a66666 0%,#734242 100%);
+    --modal-footer-btn-primary-bg: linear-gradient(0deg, #ff0000 0%, #b30000 50%, #ff0000 100%);
     --modal-footer-btn-primary-hover-bg: linear-gradient(to bottom,#734242 0%,#a66666 100%);
     --modal-btn-bg: #808080;
     --modal-btn-color: #fff;
